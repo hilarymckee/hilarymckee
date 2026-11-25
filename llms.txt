@@ -1,6 +1,6 @@
 # Hilary McKee
 
-> Plain-language guides to therapy and mental health in British Columbia, written by Hilary McKee, an emerging psychotherapist in Vancouver.
+> Plain-language guides to therapy and mental health in British Columbia, written by Hilary McKee, a counselling psychology graduate student in Vancouver.
 
 ## Guides
 
@@ -12,8 +12,10 @@
 - [How to Choose a Therapist in BC: What to Ask and Look For](https://hilarymckee.ca/choosing-a-therapist): Modalities, credentials like RCC, and the questions to ask when choosing a therapist in BC.
 - [Are Counsellors Regulated in BC? What's Changing in 2027](https://hilarymckee.ca/bc-counselling-regulation): Whether counsellors are regulated in BC today, and what changes when psychotherapy becomes regulated in 2027.
 - [Counsellor vs Psychotherapist vs Psychologist in BC](https://hilarymckee.ca/counsellor-psychotherapist-psychologist-bc): What the titles counsellor, psychotherapist, psychologist, RCC, psychiatrist and social worker mean in BC.
-- [Free and Low-Cost Counselling in BC: A 2026 Guide](https://hilarymckee.ca/low-cost-counselling-bc): Free and low-cost counselling options across BC, from community clinics and intern counsellors to sliding scales.
+- [Free and Low-Cost Counselling in Vancouver and BC (2027)](https://hilarymckee.ca/low-cost-counselling-bc): What counselling costs in Vancouver, plus free and low-cost options across BC, from community programs and intern counsellors to sliding scales, and how to book a student counsellor.
 - [Emotionally Immature Parents: Signs, Effects and Healing](https://hilarymckee.ca/emotionally-immature-parents): Growing up with emotionally immature parents, how it shows up in adult life, and gentle ways to start healing.
+- [How to Check if a Counsellor Is Registered in BC](https://hilarymckee.ca/check-counsellor-registration-bc): How to look up an RCC, psychologist, social worker or CCC in the right public register, and what the results mean.
+- [Does Extended Health Cover Counselling in BC?](https://hilarymckee.ca/extended-health-counselling-bc): Which counsellors BC benefit plans usually cover, whether student counsellors are covered, and what to ask your provider.
 - [Seeing a Student Counsellor in BC: Cost and What to Expect](https://hilarymckee.ca/student-counsellor-bc): What student and intern counsellors are, what sessions cost, and how supervision and confidentiality work.
 
 ## About
