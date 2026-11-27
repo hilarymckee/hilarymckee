@@ -6,6 +6,11 @@
       "source": "/psychedelic-therapy",
       "destination": "/resources",
       "permanent": true
+    },
+    {
+      "source": "/book",
+      "destination": "https://eastvancouvercounselling.janeapp.com/",
+      "permanent": false
     }
   ],
   "rewrites": [
