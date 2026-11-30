@@ -195,6 +195,9 @@ h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
 .form .form-note{font-size:16px;line-height:1.5}
 .form-status{font-size:18px;font-weight:500;margin-top:8px}
 .hp{display:none}
+.form label.consent{display:flex;gap:12px;align-items:flex-start;font-size:17px;font-weight:400;letter-spacing:0;text-transform:none;line-height:1.45;cursor:pointer}
+.form label.consent input{flex:none;width:22px;height:22px;min-height:0;padding:0;margin:2px 0 0;accent-color:var(--ink)}
+.crisis-note{margin:28px 0 0;max-width:34em;background:var(--cream-box);border:var(--line);border-radius:16px;padding:18px 22px;font-size:17px;line-height:1.55}
 
 /* footer */
 .site-footer{background:var(--dark);color:#FFFDFA;padding:64px 0 48px}
