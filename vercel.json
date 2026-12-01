@@ -9,7 +9,7 @@
     },
     {
       "source": "/book",
-      "destination": "https://eastvancouvercounselling.janeapp.com/",
+      "destination": "https://eastvancouvercounselling.janeapp.com/#/staff_member/102/bio",
       "permanent": false
     }
   ],
