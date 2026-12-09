@@ -121,6 +121,19 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  // Track booking clicks in Google Analytics
+  document.querySelectorAll('a[href="/book"], a[href*="janeapp.com"]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'book_click', {
+          link_text: (link.textContent || '').trim().slice(0, 100),
+          page_path: window.location.pathname,
+          transport_type: 'beacon'
+        });
+      }
+    });
+  });
+
   // External links open in a new tab
   document.querySelectorAll('a[href]').forEach(function (link) {
     if (link.hostname && link.hostname !== window.location.hostname && link.protocol.indexOf('http') === 0) {
