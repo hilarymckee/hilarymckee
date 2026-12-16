@@ -376,3 +376,5 @@ h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
 /* pill buttons inside article text keep dark text on coral */
 .prose .btn{color:var(--ink);text-decoration:none}
 .prose .cta-row{margin:28px 0 36px}
+
+.references a{overflow-wrap:anywhere;word-break:break-word}
